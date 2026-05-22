@@ -2,7 +2,7 @@
 
 ## 1. How to run
 
-Open `index.html` file, right click and select open with liv server` — it opens directly in any browser. No install, no build step, nothing to set up.
+Just double click `index.html — it opens directly in any browser. No install, no build step, nothing to set up.
 
 **Live Demo:**  https://abusufyan01.github.io/tip-calculator/
 

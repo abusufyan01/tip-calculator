@@ -15,7 +15,7 @@ tip-calculator/
 
 **Option 1 — just open the file (easiest)**
 
-Open `index.html` file, right click and select open with liv server  — it opens directly in your browser. No install needed.
+Double click `index.html`  — it opens directly in your browser. No install needed.
 
 
 **Live Demo:**  https://abusufyan01.github.io/tip-calculator/
