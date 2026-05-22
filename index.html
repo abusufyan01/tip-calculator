@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tip Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Tip Calculator</h2>
+    <div class="subtitle">enter details below — updates live</div>
+
+    <!-- Bill Amount -->
+    <div class="field">
+      <label>Bill Amount (Rs)</label>
+      <input type="number" class="num" placeholder="0.00" min="0">
+      <div class="error-msg" id="bill-error">⚠ Please enter a valid bill amount (must be greater than 0).</div>
+    </div>
+
+    <!-- Tip % -->
+    <div class="field">
+      <label>Tip Percentage</label>
+      <input type="number" class="tipper" placeholder="e.g. 15" min="0" max="100">
+      <div class="preset-btns">
+        <button class="preset" data-val="10">10%</button>
+        <button class="preset" data-val="15">15%</button>
+        <button class="preset" data-val="20">20%</button>
+      </div>
+      <div class="error-msg" id="tip-error">⚠ Tip must be between 0% and 100%.</div>
+    </div>
+
+    <!-- Number of people -->
+    <div class="field">
+      <label>Number of People</label>
+      <input type="number" class="per" placeholder="1" min="1">
+      <div class="error-msg" id="person-error">⚠ Please enter at least 1 person (whole number only).</div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Results -->
+    <div class="display" id="display-box">
+      <div class="empty-msg" id="empty-msg">Fill in all fields to see results</div>
+      <p class="one" style="display:none">
+        <span class="label">Tip Amount</span>
+        <span class="value" id="val-tip"></span>
+      </p>
+      <p class="two" style="display:none">
+        <span class="label">Grand Total</span>
+        <span class="value" id="val-total"></span>
+      </p>
+      <p class="three per-person" style="display:none">
+        <span class="label">Per Person</span>
+        <span class="value" id="val-per"></span>
+      </p>
+    </div>
+
+    <button class="reset-btn">↺ Reset</button>
+  </div>
+
+  <script src="script.js">
+    
+  </script>
+</body>
+</html>
