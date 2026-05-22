@@ -4,7 +4,7 @@
 
 Open `index.html` file, right click and select open with liv server` — it opens directly in any browser. No install, no build step, nothing to set up.
 
-**Live Demo:** https://YOUR_USERNAME.github.io/tip-calculator/
+**Live Demo:**  https://abusufyan01.github.io/tip-calculator/
 
 ---
 
